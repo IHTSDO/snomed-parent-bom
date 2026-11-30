@@ -60,7 +60,7 @@
         <snomed-boot.version>7.1.0-SNAPSHOT</snomed-boot.version>
         <snomed-drools.version>7.1.0-SNAPSHOT</snomed-drools.version>
         <snomed-owl-toolkit.version>7.0.0</snomed-owl-toolkit.version>
-        <snomed-utilities.version>3.0.0</snomed-utilities.version>
+        <snomed-utilities.version>3.1.0-SNAPSHOT</snomed-utilities.version>
         <snomed-template-parser.version>6.0.0</snomed-template-parser.version>
         <snomed-ecl-parser.version>5.0.0</snomed-ecl-parser.version>
         <mrcm-validator.version>5.1.0-SNAPSHOT</mrcm-validator.version>
