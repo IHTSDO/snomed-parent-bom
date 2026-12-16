@@ -488,10 +488,12 @@
                 <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
                 <version>${springdoc.version}</version>
             </dependency>
+            <!-- Overrides the swagger-ui that springdoc brings in. swagger-ui bundles DOMPurify in
+                 swagger-ui-bundle.js, so a DOMPurify fix only arrives through a newer swagger-ui. -->
             <dependency>
                 <groupId>org.webjars</groupId>
                 <artifactId>swagger-ui</artifactId>
-                <version>5.32.11</version>
+                <version>5.36.0</version>
             </dependency>
 
             <!-- _____         _
