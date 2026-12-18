@@ -96,7 +96,7 @@
         <spring.version>7.0.9</spring.version>
         <spring-boot.version>4.1.1</spring-boot.version>
         <!-- spring-security is left to spring-boot-dependencies (4.1.1 manages 7.1.1). -->
-        <springdoc.version>3.1.0</springdoc.version><!-- 3.x is the Spring Boot 4 line; 2.x is Boot 3 only -->
+        <springdoc.version>3.2.1</springdoc.version><!-- 3.x is the Spring Boot 4 line; 2.x is Boot 3 only -->
         <!-- Oakwood. 2025.1.2 is the first patch to support Boot 4.1.x; 2025.1.3 is the
              current one and manages consul 5.0.3 / vault 5.0.2. -->
         <spring-cloud.version>2025.1.3</spring-cloud.version>
